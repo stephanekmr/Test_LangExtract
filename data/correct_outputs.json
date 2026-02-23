@@ -1,0 +1,32 @@
+{
+    "nom_projet": "HÉLICE",
+    "emprunteur": "INDUSTRIE X-SUD SAS",
+    "agent": "CRÉDIT AGRICOLE S.A.",
+    "facilites": [
+        {
+            "nom": "Tranche A",
+            "montant": 250000000,
+            "devise": "EUR",
+            "type": "Prêt à Terme",
+            "maturite_mois": 84
+        },
+        {
+            "nom": "Tranche B",
+            "montant": 75000000,
+            "devise": "USD",
+            "type": "Crédit Renouvelable",
+            "maturite_mois": 60
+        }
+    ],
+    "marge_initiale_pct": 3.25,
+    "covenants": {
+        "levier_max_2026": 4.5,
+        "levier_max_2027": 4.0,
+        "couverture_interets_min": 4.0,
+        "plafond_retraitements_ebitda_pct": 15.0
+    },
+    "seuil_defaut_croise": {
+        "montant": 10000000,
+        "devise": "EUR"
+    }
+}

@@ -1,0 +1,164 @@
+{
+  "langextract_version": "1.1.1",
+  "model_id": "gemini-2.5-flash",
+  "extraction_time_seconds": 23.14,
+  "score": 90.91,
+  "fields_total": 11,
+  "fields_ok": 10,
+  "fields_partial": 0,
+  "fields_fail": 1,
+  "predicted_output": {
+    "nom_projet": "HÉLICE",
+    "emprunteur": "INDUSTRIE X-SUD SAS",
+    "agent": "CRÉDIT AGRICOLE S.A.",
+    "facilites": [
+      {
+        "nom": "Tranche A",
+        "montant": 250000000,
+        "devise": "EUR",
+        "type": "Prêt à Terme",
+        "maturite_mois": null
+      },
+      {
+        "nom": "Tranche B",
+        "montant": 75000000,
+        "devise": "USD",
+        "type": "Crédit Renouvelable",
+        "maturite_mois": null
+      },
+      {
+        "nom": "Tranche A",
+        "montant": 84,
+        "devise": "null",
+        "type": "null",
+        "maturite_mois": 84
+      },
+      {
+        "nom": "Tranche B",
+        "montant": 60,
+        "devise": "null",
+        "type": "null",
+        "maturite_mois": 60
+      }
+    ],
+    "marge_initiale_pct": 3.25,
+    "covenants": {
+      "levier_max_2026": 4.5,
+      "levier_max_2027": 4.0,
+      "couverture_interets_min": 4.0,
+      "plafond_retraitements_ebitda_pct": 15.0
+    },
+    "seuil_defaut_croise": {
+      "montant": 10000000,
+      "devise": "EUR"
+    }
+  },
+  "expected_output": {
+    "nom_projet": "HÉLICE",
+    "emprunteur": "INDUSTRIE X-SUD SAS",
+    "agent": "CRÉDIT AGRICOLE S.A.",
+    "facilites": [
+      {
+        "nom": "Tranche A",
+        "montant": 250000000,
+        "devise": "EUR",
+        "type": "Prêt à Terme",
+        "maturite_mois": 84
+      },
+      {
+        "nom": "Tranche B",
+        "montant": 75000000,
+        "devise": "USD",
+        "type": "Crédit Renouvelable",
+        "maturite_mois": 60
+      }
+    ],
+    "marge_initiale_pct": 3.25,
+    "covenants": {
+      "levier_max_2026": 4.5,
+      "levier_max_2027": 4.0,
+      "couverture_interets_min": 4.0,
+      "plafond_retraitements_ebitda_pct": 15.0
+    },
+    "seuil_defaut_croise": {
+      "montant": 10000000,
+      "devise": "EUR"
+    }
+  },
+  "details": [
+    {
+      "field": "nom_projet",
+      "expected": "HÉLICE",
+      "predicted": "HÉLICE",
+      "score": 1
+    },
+    {
+      "field": "emprunteur",
+      "expected": "INDUSTRIE X-SUD SAS",
+      "predicted": "INDUSTRIE X-SUD SAS",
+      "score": 1
+    },
+    {
+      "field": "agent",
+      "expected": "CRÉDIT AGRICOLE S.A.",
+      "predicted": "CRÉDIT AGRICOLE S.A.",
+      "score": 1
+    },
+    {
+      "field": "facilites",
+      "expected": [
+        "{'nom': 'Tranche A', 'montant': 250000000, 'devise': 'EUR', 'type': 'Prêt à Terme', 'maturite_mois': 84}",
+        "{'nom': 'Tranche B', 'montant': 75000000, 'devise': 'USD', 'type': 'Crédit Renouvelable', 'maturite_mois': 60}"
+      ],
+      "predicted": [
+        "{'nom': 'Tranche A', 'montant': 250000000, 'devise': 'EUR', 'type': 'Prêt à Terme', 'maturite_mois': None}",
+        "{'nom': 'Tranche A', 'montant': 84, 'devise': 'null', 'type': 'null', 'maturite_mois': 84}",
+        "{'nom': 'Tranche B', 'montant': 60, 'devise': 'null', 'type': 'null', 'maturite_mois': 60}",
+        "{'nom': 'Tranche B', 'montant': 75000000, 'devise': 'USD', 'type': 'Crédit Renouvelable', 'maturite_mois': None}"
+      ],
+      "score": 0
+    },
+    {
+      "field": "marge_initiale_pct",
+      "expected": 3.25,
+      "predicted": 3.25,
+      "score": 1
+    },
+    {
+      "field": "covenants.levier_max_2026",
+      "expected": 4.5,
+      "predicted": 4.5,
+      "score": 1
+    },
+    {
+      "field": "covenants.levier_max_2027",
+      "expected": 4.0,
+      "predicted": 4.0,
+      "score": 1
+    },
+    {
+      "field": "covenants.couverture_interets_min",
+      "expected": 4.0,
+      "predicted": 4.0,
+      "score": 1
+    },
+    {
+      "field": "covenants.plafond_retraitements_ebitda_pct",
+      "expected": 15.0,
+      "predicted": 15.0,
+      "score": 1
+    },
+    {
+      "field": "seuil_defaut_croise.montant",
+      "expected": 10000000,
+      "predicted": 10000000,
+      "score": 1
+    },
+    {
+      "field": "seuil_defaut_croise.devise",
+      "expected": "EUR",
+      "predicted": "EUR",
+      "score": 1
+    }
+  ]
+}

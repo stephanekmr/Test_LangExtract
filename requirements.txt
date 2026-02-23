@@ -1,0 +1,7 @@
+langextract
+pydantic
+pandas
+scikit-learn
+rich
+python-dotenv
+pypdf-
