@@ -1,4 +1,4 @@
-# API_KEY = "AIzaSyBUFHRDjCM_7ofMkZvYc8nzBT55987fsCE"
+# API_KEY = "xxxxx"
 # MODEL_ID = os.environ.get("LANGEXTRACT_MODEL", "gemini-2.0-flash")
 
 #!/usr/bin/env python3
@@ -80,7 +80,7 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
 INPUT_FILE = os.path.join(DATA_DIR, "test_datas.txt")
 EXPECTED_FILE = os.path.join(DATA_DIR, "correct_outputs.json")
 
-API_KEY = "AIzaSyBUFHRDjCM_7ofMkZvYc8nzBT55987fsCE"
+API_KEY = "xxx"
 MODEL_ID = os.environ.get("LANGEXTRACT_MODEL", "gemini-2.5-flash")
 
 MAX_RETRIES = 3
@@ -436,7 +436,7 @@ else:
 
 # # --- Config ---
 # DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
-# API_KEY = "AIzaSyBUFHRDjCM_7ofMkZvYc8nzBT55987fsCE"
+# API_KEY = "xxx"
 # MODEL_ID = os.environ.get("LANGEXTRACT_MODEL", "gemini-2.0-flash")
 
 # if not API_KEY:
